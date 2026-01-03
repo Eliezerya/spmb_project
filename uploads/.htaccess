@@ -1,0 +1,6 @@
+# prevent directory listing
+Options -Indexes
+# restrict direct script execution
+<FilesMatch "\.(php|phtml|php3)$">
+  Require all denied
+</FilesMatch>
